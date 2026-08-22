@@ -7,7 +7,7 @@ create a branch, make a small change, and open my first PR.
 
 - Learning how branches, commits, and pull requests fit together
 - A safe place to make mistakes before contributing to real projects
-- A recieve point for future notes as I keep practicing
+- A reference point for future notes as I keep practicing
 
 ## Steps I'm following
 
